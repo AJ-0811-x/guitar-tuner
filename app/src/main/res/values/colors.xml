@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#101418</color>
+    <color name="text">#F5F7FA</color>
+    <color name="quiet">#9AA5B1</color>
+    <color name="good">#3DDC84</color>
+    <color name="off">#FFB020</color>
+    <color name="in_tune_zone">#1F4D36</color>
+    <color name="button">#2A323B</color>
+    <color name="wood">#4A3426</color>
+    <color name="chosen">#2F6B4F</color>
+</resources>

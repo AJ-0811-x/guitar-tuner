@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AJ\'s Guitar Tuner</string>
+    <string name="add_tuning">+ New tuning</string>
+    <string name="new_tuning">New tuning</string>
+    <string name="name_hint">Name</string>
+    <string name="my_tuning">My tuning %d</string>
+    <string name="string_number">String %d</string>
+    <string name="string_description">String %1$d, %2$s</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_question">Delete “%s”?</string>
+    <string name="may_break">⚠ This is very high. The string may break. Tune slowly.</string>
+    <string name="pluck">Play one string</string>
+    <string name="tighten">▲ Tighten</string>
+    <string name="loosen">▼ Loosen</string>
+    <string name="in_tune">✓ In tune</string>
+    <string name="mic_needed">The tuner needs the microphone to hear your guitar. Nothing is recorded or saved.</string>
+    <string name="mic_busy">The microphone is busy. Close other apps that use it.</string>
+    <string name="allow_mic">Allow microphone</string>
+    <string name="how_to">How to tune</string>
+    <string name="all_tuned">✓ All strings tuned!</string>
+    <string name="got_it">OK</string>
+    <string name="how_to_steps">1. Pick a tuning. Most songs use Standard.\n\n2. Play one string. The picture shows its peg.\n\n3. Tighten or loosen as the screen says. Turn slowly. If the needle goes the wrong way, turn the peg the other way.\n\n4. The phone buzzes and shows ✓ when the string is done.\n\nTap a round button to hear its note. Play another string and the tuner follows. The picture is an acoustic guitar with 3 pegs on each side.</string>
+    <string name="group_favourites">Favourites</string>
+    <string name="group_mine">My tunings</string>
+    <string name="group_common">Common</string>
+    <string name="group_drop">Drop</string>
+    <string name="group_open">Open</string>
+    <string name="group_minor">Open minor</string>
+    <string name="group_modal">Modal</string>
+    <string name="group_other">Other</string>
+    <string name="favourite">Favourite %s</string>
+    <string name="delete_named">Delete %s</string>
+    <string name="group_higher">Tuned higher</string>
+    <string name="group_lower">Tuned lower</string>
+    <string name="group_double_drop">Double drop</string>
+</resources>

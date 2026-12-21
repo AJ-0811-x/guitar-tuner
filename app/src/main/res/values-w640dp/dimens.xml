@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dial_height">130dp</dimen>
+    <dimen name="note_size">64sp</dimen>
+    <dimen name="note_box">70dp</dimen>
+    <dimen name="peg_size">56dp</dimen>
+    <dimen name="head_width">150dp</dimen>
+</resources>
